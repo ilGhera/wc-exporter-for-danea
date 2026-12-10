@@ -4,7 +4,7 @@ Tags: Fattura elettronica, Danea Easyfatt, gestionale, ordini, sincronizzazione
 Version: 1.6.13
 Stable tag: 1.6.13
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 WC tested up to: 11.3.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
