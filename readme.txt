@@ -1,8 +1,8 @@
 === ilGhera Danea Exporter for WooCommerce ===
 Contributors: ghera74
 Tags: Fattura elettronica, Danea Easyfatt, gestionale, ordini, sincronizzazione
-Version: 1.6.13
-Stable tag: 1.6.13
+Version: 1.6.14
+Stable tag: 1.6.14
 Requires at least: 6.0
 Tested up to: 7.2
 WC tested up to: 11.3.1
@@ -58,6 +58,13 @@ From WordPress.org
 
 
 == Changelog ==
+
+= 1.6.14 =
+Release Date: December 10, 2026
+
+* Compatibility: WordPress 7.2
+* Bug Fix: errore fatale nella pagina di ringraziamento dopo l ordine (azione registrata senza il metodo corrispondente)
+
 
 = 1.6.13 =
 Release Date: November 26, 2026
