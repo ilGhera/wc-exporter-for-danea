@@ -35,7 +35,7 @@ class WCEXD_Functions {
 
 		if ( $init ) {
 
-            add_action( 'plugins_loaded', array( $this, 'init_wc_dependent_hooks' ), 20 );
+            $this->init_wc_dependent_hooks();
 		}
 
 		$this->fee_as_order_item = get_option( 'wcexd-fee-as-item' );
@@ -55,6 +55,20 @@ class WCEXD_Functions {
 
         /* Filters */
         add_filter( 'woocommerce_hidden_order_itemmeta', array( $this, 'hide_item_discount' ) );
+    }
+
+    /**
+     * Hide the item discount meta in the admin order page
+     *
+     * @param  array $array the hidden order item metas.
+     *
+     * @return array
+     */
+    public function hide_item_discount( $array ) {
+
+        $array[] = '_wcexd_item_discount';
+
+        return $array;
     }
 
 	/**
