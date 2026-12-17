@@ -1,0 +1,1 @@
+17b2b6a	Ordini: il dato tecnico dello sconto di riga non compare più sotto i prodotti nella pagina dell'ordine
