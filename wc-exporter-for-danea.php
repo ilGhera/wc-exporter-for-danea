@@ -7,7 +7,7 @@
  * Version: 1.6.14
  * Requires at least: 6.0
  * Tested up to: 7.2
- * WC tested up to: 11.3.1
+ * WC tested up to: 11.3.2
  * Author: ilGhera
  * Author URI: https://ilghera.com
  * Text Domain: wc-exporter-for-danea
